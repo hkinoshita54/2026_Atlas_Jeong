@@ -51,7 +51,7 @@ markers %>%
   ungroup() -> top20
 write_csv(top20, file = file.path(res_path, "top20_markers.csv"))
 
-## Check if there are RBC clusters
+## feature plot
 features <- c(
   "MKI67", "TOP2A", "MUC5AC", "TFF1", "MUC6", "PGA4", "ATP4B", "CHGA", "TRPM5", "TFF3", "CEACAM5","CEACAM6", "MSLN",
   "JCHAIN", "CD79A", "CD3D", "CD3E", "DCN", "PDGFRA", "COL1A1", "TYROBP","S100A9", "C1QC", "PECAM1", "VWF", "PLVAP", "SOX10", "S100B"
